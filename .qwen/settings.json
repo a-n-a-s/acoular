@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(my-env\\scripts\\python.exe *)",
+      "Bash(git init)",
+      "Bash(git remote *)",
+      "Bash(git commit *)",
+      "Bash(git push *)"
+    ]
+  },
+  "$version": 3
+}

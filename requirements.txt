@@ -1,0 +1,6 @@
+acoular
+streamlit
+scipy
+matplotlib
+numpy
+h5py
